@@ -1,1 +1,1 @@
-default_auto_config = 'blog.apps.BlogConfig'
+default_auto_config = "blog.apps.BlogConfig"

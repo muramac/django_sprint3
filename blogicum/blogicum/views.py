@@ -6,5 +6,5 @@ from django.views.generic import CreateView
 
 class RegistrationView(CreateView):
     form_class = UserCreationForm
-    template_name = 'registration/registration.html'
-    success_url = reverse_lazy('blog:index')
+    template_name = "registration/registration.html"
+    success_url = reverse_lazy("blog:index")

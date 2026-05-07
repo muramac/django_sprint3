@@ -1,1 +1,1 @@
-default_auto_config = 'pages.apps.PagesConfig'
+default_auto_config = "pages.apps.PagesConfig"
